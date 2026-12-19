@@ -1,0 +1,19 @@
+{
+	"key.category.hotkeychat.main": "핫키 채팅",
+	"key.hotkeychat.slot1": "채팅 슬롯 1",
+	"key.hotkeychat.slot2": "채팅 슬롯 2",
+	"key.hotkeychat.slot3": "채팅 슬롯 3",
+	"key.hotkeychat.slot4": "채팅 슬롯 4",
+	"key.hotkeychat.slot5": "채팅 슬롯 5",
+	"key.hotkeychat.slot6": "채팅 슬롯 6",
+	"key.hotkeychat.slot7": "채팅 슬롯 7",
+	"key.hotkeychat.slot8": "채팅 슬롯 8",
+
+	"hotkeychat.config.title": "핫키 채팅 설정",
+	"hotkeychat.config.slot": "슬롯 %s",
+	"hotkeychat.config.message": "채팅 내용",
+	"hotkeychat.config.hint": "예: /밥  (비워두면 사용 안 함)",
+	"hotkeychat.config.reset": "기본값으로",
+
+	"modmenu.descriptionTranslation.hotkeychat": "단축키로 지정한 채팅/명령어를 전송합니다."
+}

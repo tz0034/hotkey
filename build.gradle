@@ -1,0 +1,50 @@
+plugins {
+	// 26.x부터는 난독화가 없어서 "net.fabricmc.fabric-loom" (리맵 없는 Loom)을 쓴다.
+	id 'net.fabricmc.fabric-loom' version "${loom_version}"
+	id 'maven-publish'
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+	archivesName = project.archives_base_name
+}
+
+repositories {
+	// Mod Menu 저장소
+	maven {
+		name = 'Terraformers'
+		url = 'https://maven.terraformersmc.com/'
+	}
+}
+
+dependencies {
+	// 마인크래프트 본체 (mappings 줄은 26.x에서 삭제됨)
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+
+	// 26.x는 modImplementation 대신 implementation 을 사용한다.
+	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+
+	// Mod Menu: 설정 버튼(ModMenuApi)을 쓰려면 컴파일 때 필요하고, 개발용 실행에도 같이 뜨게 한다.
+	implementation "com.terraformersmc:modmenu:${project.modmenu_version}"
+}
+
+processResources {
+	inputs.property 'version', project.version
+
+	filesMatching('fabric.mod.json') {
+		expand 'version': inputs.properties.version
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 25
+}
+
+java {
+	withSourcesJar()
+	sourceCompatibility = JavaVersion.VERSION_25
+	targetCompatibility = JavaVersion.VERSION_25
+}

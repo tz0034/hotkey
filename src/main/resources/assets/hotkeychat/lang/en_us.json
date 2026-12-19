@@ -1,0 +1,19 @@
+{
+	"key.category.hotkeychat.main": "Hotkey Chat",
+	"key.hotkeychat.slot1": "Chat Slot 1",
+	"key.hotkeychat.slot2": "Chat Slot 2",
+	"key.hotkeychat.slot3": "Chat Slot 3",
+	"key.hotkeychat.slot4": "Chat Slot 4",
+	"key.hotkeychat.slot5": "Chat Slot 5",
+	"key.hotkeychat.slot6": "Chat Slot 6",
+	"key.hotkeychat.slot7": "Chat Slot 7",
+	"key.hotkeychat.slot8": "Chat Slot 8",
+
+	"hotkeychat.config.title": "Hotkey Chat Settings",
+	"hotkeychat.config.slot": "Slot %s",
+	"hotkeychat.config.message": "Chat message",
+	"hotkeychat.config.hint": "e.g. /home  (leave empty to disable)",
+	"hotkeychat.config.reset": "Reset to defaults",
+
+	"modmenu.descriptionTranslation.hotkeychat": "Sends a preset chat message or command when you press a hotkey."
+}
