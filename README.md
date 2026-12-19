@@ -1,6 +1,7 @@
 # Hotkey Chat (Minecraft 26.4 / Fabric)
 
 단축키를 누르면 지정한 채팅/명령어를 보내 주는 클라이언트 모드.
+
 Mod Menu(https://modrinth.com/mod/modmenu) 를 사용하지 않을 시 <게임폴더>/config/hotkeychat.json 에서 입력 내용을 변경할 수 있습니다.
 
 기본값: 넘패드 8 → `/밥`, 넘패드 9 → `/버프`
